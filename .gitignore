@@ -1,0 +1,6 @@
+.idea/
+out/
+target/
+allure-results/
+allure-report/
+*.class

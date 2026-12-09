@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Зеркало для всех репозиториев Maven: Nexus компании (работает без VPN).
+    Подключается автоматически через .mvn/maven.config как global settings,
+    поэтому личный ~/.m2/settings.xml (если он есть) продолжает работать.
+-->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0 https://maven.apache.org/xsd/settings-1.2.0.xsd">
+  <mirrors>
+    <mirror>
+      <id>nexus-qa</id>
+      <name>Nexus (QA course)</name>
+      <mirrorOf>*</mirrorOf>
+      <url>https://nexus-labs.globus-ltd.com/repository/maven-qa/</url>
+    </mirror>
+  </mirrors>
+</settings>
