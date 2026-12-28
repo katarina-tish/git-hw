@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Животные</title>
+</head>
+<body>
+<h1>Животные</h1>
+<form method="get" action="/">
+    <label for="animal">Выберите животное:</label>
+    <select id="animal" name="animal">
+        <option value="CAT" {{catSelected}}>Кошка</option>
+        <option value="DOG" {{dogSelected}}>Собака</option>
+    </select>
+    <button type="submit" id="eat" name="action" value="eat">Кормить</button>
+    <button type="submit" id="sound" name="action" value="sound">Издать звук</button>
+    <button type="submit" id="play" name="action" value="play">Играть</button>
+</form>
+<p id="result">{{result}}</p>
+</body>
+</html>
