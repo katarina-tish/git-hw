@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход</title>
+</head>
+<body>
+<h1>Вход</h1>
+<label for="name">Имя</label>
+<input id="name" type="text">
+<button id="login" type="button">Войти</button>
+<p id="greeting"></p>
+<script>
+    document.getElementById("login").addEventListener("click", function () {
+        var name = document.getElementById("name").value.trim();
+        document.getElementById("greeting").textContent = name ? "Привет, " + name + "!" : "Введите имя";
+    });
+</script>
+</body>
+</html>
