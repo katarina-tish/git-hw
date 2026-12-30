@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход — Мини-магазин</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="login">
+<header><strong>Мини-магазин</strong></header>
+<main class="panel">
+    <h1>Вход в магазин</h1>
+    <p>Учебная витрина. Данные не отправляются на сервер.</p>
+    <form id="login-form">
+        <label for="username">Логин</label>
+        <input id="username" required>
+        <label for="password">Пароль</label>
+        <input id="password" type="password" required>
+        <button id="login-button" type="submit">Войти</button>
+    </form>
+    <p id="login-error" role="alert" hidden>Неверный логин или пароль</p>
+    <small>Демо: student / demo123</small>
+</main>
+<script src="shop.js"></script>
+</body>
+</html>

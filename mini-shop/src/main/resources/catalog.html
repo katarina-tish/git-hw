@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог — Мини-магазин</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="catalog">
+<header><strong>Мини-магазин</strong><a id="cart-link" href="cart.html">Корзина (<span id="cart-count">0</span>)</a></header>
+<main>
+    <h1 id="catalog-title">Каталог</h1>
+    <div class="products">
+        <article class="product">
+            <h2>Кружка</h2>
+            <p>990 ₽</p>
+            <button id="add-mug">В корзину</button>
+        </article>
+        <article class="product">
+            <h2>Блокнот</h2>
+            <p>350 ₽</p>
+            <button id="add-notebook">В корзину</button>
+        </article>
+    </div>
+    <p id="catalog-message" role="status"></p>
+</main>
+<script src="shop.js"></script>
+</body>
+</html>
